@@ -8,9 +8,9 @@ really in doubt, which is rather the point of the review.
 import os
 
 REVIEW = (
-    "★★★★☆ He apologizes to chairs he bumps, reheats fish at midnight, "
-    "and narrates my dreams wrong. One star off. He warms my blanket "
-    "in the dryer before storms. I'm never leaving."
+    "★★★★☆ He warms my blanket in the dryer before storms, then "
+    "reheats fish at midnight and apologizes to chairs. One star "
+    "off. I'm never leaving."
 )
 
 
